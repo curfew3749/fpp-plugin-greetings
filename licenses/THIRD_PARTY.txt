@@ -1,0 +1,5 @@
+Third-party files bundled with Show Greetings
+
+js/qrcode.js - QR Code Generator for JavaScript, (c) 2009 Kazuhiko Arase, MIT license (see the header in the file).
+www/static/nunito-*.woff2 - Nunito, SIL Open Font License 1.1 (OFL-Nunito.txt).
+www/static/mountains-of-christmas-*.woff2 - Mountains of Christmas, SIL Open Font License 1.1 (OFL-MountainsOfChristmas.txt).

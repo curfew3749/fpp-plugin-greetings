@@ -1,0 +1,59 @@
+{
+ "repoName": "fpp-plugin-greetings",
+ "name": "Show Greetings",
+ "author": "Tom Kalinoski",
+ "description": "Visitors book a time and a personal greeting (\"Hi Johnny! ...\") that scrolls on a pixel overlay model before or after your shows, from a phone-friendly booking page with approvals and a word filter. Visitors' first names and gift ideas stay on this device for up to 30 days. Optional alerts go to an address you enter (for example Home Assistant or ntfy.sh). To open the booking page to the internet you set up a tunnel such as Cloudflare Tunnel yourself.",
+ "homeURL": "https://github.com/curfew3749/fpp-plugin-greetings",
+ "srcURL": "https://github.com/curfew3749/fpp-plugin-greetings.git",
+ "bugURL": "https://github.com/curfew3749/fpp-plugin-greetings/issues",
+ "documentation": "https://github.com/curfew3749/fpp-plugin-greetings#readme",
+ "allowUpdates": 1,
+ "releaseNotesStyle": "gitHistory",
+ "privacy": {
+  "summary": "Visitors book a time and pick a message on a booking page you choose to turn on. First names and gift ideas stay on this device and are deleted after 30 days.",
+  "sends": [
+   {
+    "to": "the alert address you enter",
+    "what": "a visitor's first name, gift idea, chosen time and message",
+    "why": "to alert you to new requests so you can approve them",
+    "alwaysOn": false
+   }
+  ],
+  "collects": [
+   {
+    "what": "visitors' first names, gift ideas, chosen messages and booking times",
+    "about": "visitors",
+    "keptDays": 30,
+    "canDelete": true,
+    "where": "plugindata/fpp-plugin-greetings/"
+   }
+  ],
+  "sensors": [],
+  "remoteAccess": "lan",
+  "systemChanges": [
+   {
+    "kind": "network",
+    "what": "Opens port 8899 on your network for the visitor booking page, only after you turn the booking page on"
+   },
+   {
+    "kind": "service",
+    "what": "Runs a small background program while FPP runs, to draw the messages and serve the booking page"
+   }
+  ],
+  "closedCode": false,
+  "other": "The booking page has no password by design: anyone who can reach it can send a request, which waits for your approval by default. Putting it on the internet is up to you (for example with Cloudflare Tunnel; see the Help page). Approve and Deny links in alerts carry a one-time code."
+ },
+ "versions": [
+  {
+   "minFPPVersion": "10.0",
+   "maxFPPVersion": "0",
+   "branch": "main",
+   "sha": ""
+  }
+ ],
+ "dependencies": {
+  "packages": [
+   "python3"
+  ]
+ }
+}
