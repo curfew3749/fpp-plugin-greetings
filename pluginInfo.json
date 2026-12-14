@@ -4,6 +4,7 @@
  "author": "Tom Kalinoski",
  "description": "Visitors book a time and a personal greeting (\"Hi Johnny! ...\") that scrolls on a pixel overlay model before or after your shows, from a phone-friendly booking page with approvals and a word filter. Visitors' first names and gift ideas stay on this device for up to 30 days. Optional alerts go to an address you enter (for example Home Assistant or ntfy.sh). To open the booking page to the internet you set up a tunnel such as Cloudflare Tunnel yourself.",
  "homeURL": "https://github.com/curfew3749/fpp-plugin-greetings",
+ "iconURL": "https://raw.githubusercontent.com/curfew3749/fpp-plugin-greetings/main/icon.png",
  "srcURL": "https://github.com/curfew3749/fpp-plugin-greetings.git",
  "bugURL": "https://github.com/curfew3749/fpp-plugin-greetings/issues",
  "documentation": "https://github.com/curfew3749/fpp-plugin-greetings#readme",

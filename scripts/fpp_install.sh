@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # Show Greetings install script. Runs as root; safe to run more than once.
 # It does not start the service or open any port: the service starts with fppd
 # (scripts/postStart.sh) or from the plugin page, and the booking page only
@@ -24,7 +25,7 @@ fi
 # An update keeps an already-running service running, on the new code. (An
 # upgrade from a pre-1.0 release keeps it running too; nothing new is exposed.)
 if bash "${PLUGIN_DIR}/scripts/greetings-ctl.sh" status >/dev/null 2>&1 || [ "$WAS_LEGACY" = "1" ]; then
-    bash "${PLUGIN_DIR}/scripts/greetings-ctl.sh" stop
+    bash "${PLUGIN_DIR}/scripts/greetings-ctl.sh" stop || true
     bash "${PLUGIN_DIR}/scripts/greetings-ctl.sh" start
 fi
 echo "Show Greetings installed. Open Content Setup > Show Greetings to set it up."
