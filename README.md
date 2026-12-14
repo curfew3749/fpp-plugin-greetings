@@ -22,6 +22,13 @@ a chimney):
 
 Requires FPP 10 or later and a pixel overlay model to draw on.
 
+> **Turn your FPP off during the day?** I also made a
+> [Home Assistant version](https://github.com/curfew3749/ha-show-greetings) of Show Greetings.
+> If you power FPP down between shows but still want to take requests all day, and you have
+> something like Home Assistant that stays on 24/7, the booking page and requests live there
+> instead. Messages are sent to FPP at the booked time once it's back on. It can also import
+> this plugin's settings and bookings.
+
 ---
 
 ## Contents
